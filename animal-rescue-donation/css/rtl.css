@@ -1,0 +1,277 @@
+/* ===================================
+   RTL (Right-to-Left) Styles for Arabic
+   =================================== */
+
+[dir="rtl"] {
+    direction: rtl;
+}
+
+/* Navigation RTL */
+[dir="rtl"] .nav-content {
+    flex-direction: row-reverse;
+}
+
+[dir="rtl"] .logo {
+    flex-direction: row-reverse;
+}
+
+[dir="rtl"] .nav-links {
+    flex-direction: row-reverse;
+}
+
+/* Language Toggle RTL */
+[dir="rtl"] .language-toggle {
+    left: 20px;
+    right: auto;
+}
+
+/* Hero Stats RTL */
+[dir="rtl"] .hero-cta {
+    flex-direction: row-reverse;
+}
+
+[dir="rtl"] .hero-stats {
+    flex-direction: row-reverse;
+}
+
+/* Donation Widget RTL */
+[dir="rtl"] .donation-type-toggle {
+    flex-direction: row-reverse;
+}
+
+[dir="rtl"] .payment-options {
+    direction: rtl;
+}
+
+[dir="rtl"] .payment-btn {
+    direction: rtl;
+}
+
+[dir="rtl"] .security-badges {
+    flex-direction: row-reverse;
+}
+
+/* Form Elements RTL */
+[dir="rtl"] .form-row {
+    direction: rtl;
+}
+
+[dir="rtl"] .checkbox-label {
+    flex-direction: row-reverse;
+}
+
+[dir="rtl"] .checkbox-label input[type="checkbox"] {
+    margin-left: var(--spacing-sm);
+    margin-right: 0;
+}
+
+/* Progress Stats RTL */
+[dir="rtl"] .progress-stats {
+    direction: rtl;
+}
+
+/* Stories Grid RTL */
+[dir="rtl"] .story-cta {
+    flex-direction: row-reverse;
+}
+
+/* Animal Card RTL */
+[dir="rtl"] .animal-status {
+    right: auto;
+    left: 12px;
+}
+
+[dir="rtl"] .animal-meta {
+    flex-direction: row-reverse;
+}
+
+[dir="rtl"] .animal-actions {
+    flex-direction: row-reverse;
+}
+
+/* Wishlist RTL */
+[dir="rtl"] .wishlist-grid {
+    direction: rtl;
+}
+
+/* Volunteer Benefits RTL */
+[dir="rtl"] .volunteer-benefits li {
+    padding-left: 0;
+    padding-right: var(--spacing-xl);
+}
+
+[dir="rtl"] .volunteer-benefits li::before {
+    left: auto;
+    right: 0;
+}
+
+/* Social Links RTL */
+[dir="rtl"] .social-links {
+    flex-direction: row-reverse;
+}
+
+/* Footer RTL */
+[dir="rtl"] .footer-bottom {
+    flex-direction: row-reverse;
+}
+
+[dir="rtl"] .footer-legal {
+    flex-direction: row-reverse;
+}
+
+[dir="rtl"] .contact-info li {
+    flex-direction: row-reverse;
+    text-align: right;
+}
+
+[dir="rtl"] .contact-info svg {
+    margin-left: var(--spacing-sm);
+    margin-right: 0;
+}
+
+/* Modal RTL */
+[dir="rtl"] .modal-close {
+    right: auto;
+    left: 20px;
+}
+
+[dir="rtl"] .animal-modal-actions {
+    flex-direction: row-reverse;
+}
+
+/* Alert RTL */
+[dir="rtl"] .alert {
+    flex-direction: row-reverse;
+}
+
+[dir="rtl"] .alert-close {
+    margin-left: 0;
+    margin-right: auto;
+}
+
+/* Toast RTL */
+[dir="rtl"] .toast-container {
+    right: auto;
+    left: 20px;
+}
+
+[dir="rtl"] .toast {
+    flex-direction: row-reverse;
+}
+
+[dir="rtl"] .toast-close {
+    margin-left: 0;
+    margin-right: auto;
+}
+
+/* Carousel Controls RTL */
+[dir="rtl"] .carousel-controls {
+    flex-direction: row-reverse;
+}
+
+/* FAQ RTL */
+[dir="rtl"] .faq-question {
+    flex-direction: row-reverse;
+}
+
+/* Trust Links RTL */
+[dir="rtl"] .trust-links {
+    flex-direction: row-reverse;
+}
+
+/* Partners Grid RTL */
+[dir="rtl"] .partners-grid {
+    direction: rtl;
+}
+
+/* Newsletter Form RTL */
+[dir="rtl"] .newsletter-form {
+    flex-direction: row-reverse;
+}
+
+/* Badge Group RTL */
+[dir="rtl"] .badge-group {
+    flex-direction: row-reverse;
+}
+
+[dir="rtl"] .badge-item {
+    flex-direction: row-reverse;
+}
+
+/* Scroll to Top RTL */
+[dir="rtl"] .scroll-to-top {
+    right: auto;
+    left: 30px;
+}
+
+/* Meta Item RTL */
+[dir="rtl"] .meta-item {
+    text-align: right;
+}
+
+/* Divider Text RTL */
+[dir="rtl"] .divider-text {
+    flex-direction: row-reverse;
+}
+
+/* Gallery RTL */
+[dir="rtl"] .animal-modal-gallery {
+    direction: rtl;
+}
+
+[dir="rtl"] .image-gallery {
+    direction: rtl;
+}
+
+/* Responsive RTL Adjustments */
+@media (max-width: 768px) {
+    [dir="rtl"] .language-toggle {
+        left: 10px;
+        right: auto;
+    }
+    
+    [dir="rtl"] .toast-container {
+        left: 10px;
+        right: auto;
+    }
+    
+    [dir="rtl"] .scroll-to-top {
+        left: 20px;
+        right: auto;
+    }
+}
+
+/* Arabic Font Optimization */
+[dir="rtl"] body {
+    font-family: 'Segoe UI', Tahoma, Arial, 'Helvetica Neue', sans-serif;
+}
+
+[dir="rtl"] .hero-title,
+[dir="rtl"] .section-header h2,
+[dir="rtl"] h1, [dir="rtl"] h2, [dir="rtl"] h3 {
+    font-weight: 700;
+    letter-spacing: 0;
+}
+
+/* Text Alignment RTL */
+[dir="rtl"] .text-center {
+    text-align: center;
+}
+
+[dir="rtl"] .text-left {
+    text-align: right;
+}
+
+[dir="rtl"] .text-right {
+    text-align: left;
+}
+
+/* Number Formatting RTL (keep numbers LTR) */
+[dir="rtl"] .stat-number,
+[dir="rtl"] .stat-value,
+[dir="rtl"] .progress-percentage,
+[dir="rtl"] .wishlist-price,
+[dir="rtl"] .amount-btn {
+    direction: ltr;
+    unicode-bidi: embed;
+}

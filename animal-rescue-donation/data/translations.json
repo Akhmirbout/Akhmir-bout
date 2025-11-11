@@ -1,0 +1,358 @@
+{
+  "en": {
+    "nav": {
+      "title": "Animal Rescue",
+      "about": "About",
+      "animals": "Animals",
+      "impact": "Impact",
+      "volunteer": "Volunteer",
+      "faq": "FAQ",
+      "donate": "Donate Now"
+    },
+    "hero": {
+      "title": "Every Life Deserves a Second Chance",
+      "subtitle": "Join us in rescuing, healing, and rehoming animals in need. Your compassion can transform lives today.",
+      "cta": "Donate Now",
+      "learn": "See Our Impact",
+      "stats": {
+        "rescued": "Animals Rescued",
+        "adopted": "Successfully Adopted",
+        "donors": "Active Donors"
+      }
+    },
+    "donation": {
+      "title": "Make Your Donation",
+      "subtitle": "Every contribution helps us save more lives. Choose your impact below.",
+      "oneTime": "One-Time",
+      "monthly": "Monthly",
+      "custom": "Custom",
+      "paymentMethod": "Choose Payment Method",
+      "card": "Credit Card",
+      "mobile": "Mobile Money",
+      "impact": {
+        "25": "Your $25 donation can provide food for one animal for a week",
+        "50": "Your $50 donation can cover basic medical care for one animal",
+        "100": "Your $100 donation can provide medical care for 2 rescued animals",
+        "250": "Your $250 donation can cover spay/neuter surgery for multiple animals",
+        "500": "Your $500 donation can fund emergency medical treatment"
+      },
+      "form": {
+        "name": "Full Name *",
+        "email": "Email Address *",
+        "phone": "Phone Number (Optional)",
+        "cardNumber": "Card Number *",
+        "expiry": "Expiry Date *",
+        "cvc": "CVC *",
+        "mobileNumber": "Mobile Number *",
+        "provider": "Provider *",
+        "coverFees": "Cover transaction fees so 100% goes to animals",
+        "updates": "Send me updates about the animals I'm helping",
+        "submit": "Complete Donation",
+        "paypalNote": "PayPal button will appear here after integration"
+      }
+    },
+    "campaign": {
+      "title": "Winter Emergency Fund",
+      "description": "Help us provide shelter, warmth, and medical care during the harsh winter months",
+      "raised": "Raised",
+      "goal": "Goal",
+      "donors": "Donors",
+      "recentDonors": "Recent Donors"
+    },
+    "impact": {
+      "title": "Stories of Hope & Transformation",
+      "subtitle": "See how your donations create real change in the lives of animals"
+    },
+    "animals": {
+      "title": "Meet Our Rescued Animals",
+      "subtitle": "Each one has a unique story and is waiting for a loving home"
+    },
+    "wishlist": {
+      "title": "Donate Essential Supplies",
+      "subtitle": "Help us stock our shelter with items our animals need most"
+    },
+    "volunteer": {
+      "title": "Join Our Volunteer Team",
+      "description": "Make a hands-on difference in the lives of rescued animals. Whether you can spare a few hours a week or want to commit to regular shifts, we have opportunities for everyone.",
+      "benefits": {
+        "title": "Why Volunteer With Us?",
+        "1": "Work directly with rescued animals",
+        "2": "Flexible scheduling to fit your lifestyle",
+        "3": "Training and support provided",
+        "4": "Join a passionate community",
+        "5": "Make a tangible impact every day"
+      },
+      "form": {
+        "title": "Sign Up to Volunteer",
+        "name": "Full Name *",
+        "email": "Email Address *",
+        "phone": "Phone Number *",
+        "role": "Preferred Role *",
+        "availability": "Availability *",
+        "startDate": "Preferred Start Date *",
+        "experience": "Previous Experience with Animals",
+        "id": "ID Document (Optional)",
+        "idNote": "For background check purposes",
+        "submit": "Submit Application"
+      },
+      "roles": {
+        "animalCare": "Animal Care",
+        "dogWalking": "Dog Walking",
+        "catSocial": "Cat Socialization",
+        "admin": "Administrative Support",
+        "events": "Event Coordination",
+        "transport": "Animal Transport",
+        "foster": "Foster Care"
+      },
+      "availability": {
+        "weekdayMorning": "Weekday Mornings",
+        "weekdayAfternoon": "Weekday Afternoons",
+        "weekdayEvening": "Weekday Evenings",
+        "weekend": "Weekends",
+        "flexible": "Flexible"
+      }
+    },
+    "social": {
+      "partners": {
+        "title": "Trusted By"
+      },
+      "testimonials": {
+        "title": "What Our Supporters Say"
+      }
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "subtitle": "Everything you need to know about donating and supporting our mission"
+    },
+    "trust": {
+      "secure": {
+        "title": "Secure Donations",
+        "description": "256-bit SSL encryption protects your information"
+      },
+      "compliant": {
+        "title": "PCI Compliant",
+        "description": "Meeting the highest security standards"
+      },
+      "transparent": {
+        "title": "100% Transparent",
+        "description": "See exactly how your donation is used"
+      },
+      "certified": {
+        "title": "Certified Non-Profit",
+        "description": "501(c)(3) tax-deductible donations"
+      },
+      "links": {
+        "privacy": "Privacy Policy",
+        "terms": "Terms of Service",
+        "financials": "Financial Reports",
+        "annual": "Annual Report"
+      }
+    },
+    "footer": {
+      "about": {
+        "title": "About Us",
+        "description": "We are dedicated to rescuing, rehabilitating, and rehoming animals in need. Every life matters, and together we can make a difference."
+      },
+      "quickLinks": {
+        "title": "Quick Links",
+        "about": "About Us",
+        "animals": "Our Animals",
+        "impact": "Our Impact",
+        "volunteer": "Volunteer",
+        "faq": "FAQ"
+      },
+      "contact": {
+        "title": "Contact Us"
+      },
+      "newsletter": {
+        "title": "Stay Updated",
+        "description": "Get rescue stories and updates delivered to your inbox",
+        "placeholder": "Your email address",
+        "submit": "Subscribe"
+      },
+      "legal": {
+        "privacy": "Privacy Policy",
+        "terms": "Terms of Service",
+        "cookies": "Cookie Policy"
+      }
+    }
+  },
+  "ar": {
+    "nav": {
+      "title": "إنقاذ الحيوانات",
+      "about": "من نحن",
+      "animals": "الحيوانات",
+      "impact": "التأثير",
+      "volunteer": "تطوع",
+      "faq": "الأسئلة الشائعة",
+      "donate": "تبرع الآن"
+    },
+    "hero": {
+      "title": "كل حياة تستحق فرصة ثانية",
+      "subtitle": "انضم إلينا في إنقاذ وعلاج وإعادة إيواء الحيوانات المحتاجة. تعاطفك يمكن أن يغير الحياة اليوم.",
+      "cta": "تبرع الآن",
+      "learn": "شاهد تأثيرنا",
+      "stats": {
+        "rescued": "حيوان تم إنقاذه",
+        "adopted": "تم تبنيه بنجاح",
+        "donors": "متبرع نشط"
+      }
+    },
+    "donation": {
+      "title": "قدم تبرعك",
+      "subtitle": "كل مساهمة تساعدنا في إنقاذ المزيد من الأرواح. اختر تأثيرك أدناه.",
+      "oneTime": "مرة واحدة",
+      "monthly": "شهري",
+      "custom": "مخصص",
+      "paymentMethod": "اختر طريقة الدفع",
+      "card": "بطاقة ائتمان",
+      "mobile": "المحفظة الإلكترونية",
+      "impact": {
+        "25": "تبرعك بمبلغ 25 دولارًا يمكن أن يوفر الطعام لحيوان واحد لمدة أسبوع",
+        "50": "تبرعك بمبلغ 50 دولارًا يمكن أن يغطي الرعاية الطبية الأساسية لحيوان واحد",
+        "100": "تبرعك بمبلغ 100 دولار يمكن أن يوفر الرعاية الطبية لحيوانين تم إنقاذهما",
+        "250": "تبرعك بمبلغ 250 دولارًا يمكن أن يغطي جراحة التعقيم لعدة حيوانات",
+        "500": "تبرعك بمبلغ 500 دولار يمكن أن يمول العلاج الطبي الطارئ"
+      },
+      "form": {
+        "name": "الاسم الكامل *",
+        "email": "عنوان البريد الإلكتروني *",
+        "phone": "رقم الهاتف (اختياري)",
+        "cardNumber": "رقم البطاقة *",
+        "expiry": "تاريخ الانتهاء *",
+        "cvc": "رمز الأمان *",
+        "mobileNumber": "رقم الهاتف المحمول *",
+        "provider": "مزود الخدمة *",
+        "coverFees": "تغطية رسوم المعاملة بحيث يذهب 100٪ للحيوانات",
+        "updates": "أرسل لي تحديثات حول الحيوانات التي أساعدها",
+        "submit": "إتمام التبرع",
+        "paypalNote": "سيظهر زر PayPal هنا بعد التكامل"
+      }
+    },
+    "campaign": {
+      "title": "صندوق الطوارئ الشتوي",
+      "description": "ساعدنا في توفير المأوى والدفء والرعاية الطبية خلال أشهر الشتاء القاسية",
+      "raised": "تم جمعه",
+      "goal": "الهدف",
+      "donors": "متبرع",
+      "recentDonors": "المتبرعون الأخيرون"
+    },
+    "impact": {
+      "title": "قصص الأمل والتحول",
+      "subtitle": "شاهد كيف تحدث تبرعاتك تغييرًا حقيقيًا في حياة الحيوانات"
+    },
+    "animals": {
+      "title": "تعرف على حيواناتنا المنقذة",
+      "subtitle": "كل واحد لديه قصة فريدة وينتظر منزلًا محبًا"
+    },
+    "wishlist": {
+      "title": "تبرع بالإمدادات الأساسية",
+      "subtitle": "ساعدنا في تخزين ملجأنا بالعناصر التي تحتاجها حيواناتنا أكثر"
+    },
+    "volunteer": {
+      "title": "انضم إلى فريق المتطوعين لدينا",
+      "description": "أحدث فرقًا عمليًا في حياة الحيوانات المنقذة. سواء كان بإمكانك تخصيص بضع ساعات في الأسبوع أو ترغب في الالتزام بنوبات منتظمة، لدينا فرص للجميع.",
+      "benefits": {
+        "title": "لماذا تتطوع معنا؟",
+        "1": "العمل مباشرة مع الحيوانات المنقذة",
+        "2": "جدولة مرنة لتناسب نمط حياتك",
+        "3": "توفير التدريب والدعم",
+        "4": "انضم إلى مجتمع شغوف",
+        "5": "أحدث تأثيرًا ملموسًا كل يوم"
+      },
+      "form": {
+        "title": "سجل للتطوع",
+        "name": "الاسم الكامل *",
+        "email": "عنوان البريد الإلكتروني *",
+        "phone": "رقم الهاتف *",
+        "role": "الدور المفضل *",
+        "availability": "التوفر *",
+        "startDate": "تاريخ البدء المفضل *",
+        "experience": "الخبرة السابقة مع الحيوانات",
+        "id": "وثيقة الهوية (اختياري)",
+        "idNote": "لأغراض فحص الخلفية",
+        "submit": "إرسال الطلب"
+      },
+      "roles": {
+        "animalCare": "رعاية الحيوانات",
+        "dogWalking": "المشي مع الكلاب",
+        "catSocial": "التنشئة الاجتماعية للقطط",
+        "admin": "الدعم الإداري",
+        "events": "تنسيق الفعاليات",
+        "transport": "نقل الحيوانات",
+        "foster": "الرعاية المؤقتة"
+      },
+      "availability": {
+        "weekdayMorning": "صباح أيام الأسبوع",
+        "weekdayAfternoon": "بعد ظهر أيام الأسبوع",
+        "weekdayEvening": "مساء أيام الأسبوع",
+        "weekend": "عطلات نهاية الأسبوع",
+        "flexible": "مرن"
+      }
+    },
+    "social": {
+      "partners": {
+        "title": "موثوق به من قبل"
+      },
+      "testimonials": {
+        "title": "ما يقوله داعمونا"
+      }
+    },
+    "faq": {
+      "title": "الأسئلة الشائعة",
+      "subtitle": "كل ما تحتاج لمعرفته حول التبرع ودعم مهمتنا"
+    },
+    "trust": {
+      "secure": {
+        "title": "تبرعات آمنة",
+        "description": "تشفير SSL 256 بت يحمي معلوماتك"
+      },
+      "compliant": {
+        "title": "متوافق مع PCI",
+        "description": "تلبية أعلى معايير الأمان"
+      },
+      "transparent": {
+        "title": "شفافية 100٪",
+        "description": "شاهد بالضبط كيف يتم استخدام تبرعك"
+      },
+      "certified": {
+        "title": "منظمة غير ربحية معتمدة",
+        "description": "تبرعات معفاة من الضرائب 501(c)(3)"
+      },
+      "links": {
+        "privacy": "سياسة الخصوصية",
+        "terms": "شروط الخدمة",
+        "financials": "التقارير المالية",
+        "annual": "التقرير السنوي"
+      }
+    },
+    "footer": {
+      "about": {
+        "title": "من نحن",
+        "description": "نحن ملتزمون بإنقاذ وإعادة تأهيل وإعادة إيواء الحيوانات المحتاجة. كل حياة مهمة، ومعًا يمكننا إحداث فرق."
+      },
+      "quickLinks": {
+        "title": "روابط سريعة",
+        "about": "من نحن",
+        "animals": "حيواناتنا",
+        "impact": "تأثيرنا",
+        "volunteer": "تطوع",
+        "faq": "الأسئلة الشائعة"
+      },
+      "contact": {
+        "title": "اتصل بنا"
+      },
+      "newsletter": {
+        "title": "ابق على اطلاع",
+        "description": "احصل على قصص الإنقاذ والتحديثات في صندوق الوارد الخاص بك",
+        "placeholder": "عنوان بريدك الإلكتروني",
+        "submit": "اشترك"
+      },
+      "legal": {
+        "privacy": "سياسة الخصوصية",
+        "terms": "شروط الخدمة",
+        "cookies": "سياسة ملفات تعريف الارتباط"
+      }
+    }
+  }
+}

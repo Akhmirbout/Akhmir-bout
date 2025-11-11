@@ -1,0 +1,140 @@
+[
+  {
+    "id": 1,
+    "name": "Luna",
+    "species": "Dog",
+    "breed": "Golden Retriever Mix",
+    "age": "3 years",
+    "gender": "Female",
+    "size": "Large",
+    "rescueDate": "2024-08-15",
+    "status": "Available",
+    "shortDescription": "Sweet and gentle Luna loves cuddles and long walks. She's great with kids and other dogs.",
+    "fullDescription": "Luna came to us after being found abandoned in a park. Despite her rough start, she has blossomed into the most loving and affectionate companion. She's fully house-trained, knows basic commands, and walks beautifully on a leash. Luna would thrive in a home with a yard where she can play and explore. She gets along wonderfully with children and other dogs, making her perfect for an active family.",
+    "personality": ["Friendly", "Gentle", "Playful", "Good with kids"],
+    "medicalInfo": "Spayed, vaccinated, microchipped. Healthy with no known medical issues.",
+    "adoptionFee": 250,
+    "sponsorshipMonthly": 50,
+    "images": [
+      "assets/images/animals/luna-1.jpg",
+      "assets/images/animals/luna-2.jpg",
+      "assets/images/animals/luna-3.jpg"
+    ],
+    "mainImage": "assets/images/animals/luna-1.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Max",
+    "species": "Cat",
+    "breed": "Domestic Shorthair",
+    "age": "2 years",
+    "gender": "Male",
+    "size": "Medium",
+    "rescueDate": "2024-09-20",
+    "status": "Available",
+    "shortDescription": "Playful Max is an energetic cat who loves toys and climbing. Perfect for an active household.",
+    "fullDescription": "Max was rescued from a hoarding situation where he didn't receive proper care. Since coming to our shelter, he's gained weight, received medical treatment, and his personality has truly shined through. He's incredibly playful and loves interactive toys, especially feather wands. Max enjoys climbing and would love a home with cat trees and window perches. While he can be shy at first, he warms up quickly and becomes very affectionate.",
+    "personality": ["Playful", "Curious", "Independent", "Affectionate"],
+    "medicalInfo": "Neutered, vaccinated, microchipped. Treated for ear mites, now fully healthy.",
+    "adoptionFee": 150,
+    "sponsorshipMonthly": 35,
+    "images": [
+      "assets/images/animals/max-1.jpg",
+      "assets/images/animals/max-2.jpg",
+      "assets/images/animals/max-3.jpg"
+    ],
+    "mainImage": "assets/images/animals/max-1.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Bella",
+    "species": "Dog",
+    "breed": "Labrador Retriever",
+    "age": "5 years",
+    "gender": "Female",
+    "size": "Large",
+    "rescueDate": "2024-07-10",
+    "status": "Sponsored",
+    "shortDescription": "Calm and loving Bella is a senior sweetheart looking for a quiet home to spend her golden years.",
+    "fullDescription": "Bella was surrendered by her previous owner who could no longer care for her. She's a mature, well-mannered dog who has clearly been loved and trained. Bella knows all basic commands and is incredibly obedient. She prefers leisurely walks and cozy naps over high-energy activities. Bella would be perfect for someone looking for a calm, loyal companion. She's gentle with everyone she meets and has a special way of sensing when someone needs comfort.",
+    "personality": ["Calm", "Loyal", "Gentle", "Well-trained"],
+    "medicalInfo": "Spayed, vaccinated, microchipped. Mild arthritis managed with supplements.",
+    "adoptionFee": 200,
+    "sponsorshipMonthly": 60,
+    "images": [
+      "assets/images/animals/bella-1.jpg",
+      "assets/images/animals/bella-2.jpg",
+      "assets/images/animals/bella-3.jpg"
+    ],
+    "mainImage": "assets/images/animals/bella-1.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Oliver",
+    "species": "Cat",
+    "breed": "Maine Coon Mix",
+    "age": "4 years",
+    "gender": "Male",
+    "size": "Large",
+    "rescueDate": "2024-10-05",
+    "status": "Available",
+    "shortDescription": "Majestic Oliver is a gentle giant who loves attention and quiet companionship.",
+    "fullDescription": "Oliver was found as a stray, thin and matted. After grooming and proper nutrition, his beautiful coat has returned and his sweet personality emerged. Despite his large size, Oliver is incredibly gentle and has a soft, quiet demeanor. He loves being brushed and will purr loudly while receiving attention. Oliver prefers a calm environment and would do best as an only pet or with another calm cat. He's the perfect companion for someone who works from home and wants a loyal friend nearby.",
+    "personality": ["Gentle", "Quiet", "Affectionate", "Laid-back"],
+    "medicalInfo": "Neutered, vaccinated, microchipped. Fully healthy.",
+    "adoptionFee": 175,
+    "sponsorshipMonthly": 40,
+    "images": [
+      "assets/images/animals/oliver-1.jpg",
+      "assets/images/animals/oliver-2.jpg",
+      "assets/images/animals/oliver-3.jpg"
+    ],
+    "mainImage": "assets/images/animals/oliver-1.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Daisy",
+    "species": "Dog",
+    "breed": "Beagle Mix",
+    "age": "1 year",
+    "gender": "Female",
+    "size": "Medium",
+    "rescueDate": "2024-11-01",
+    "status": "Available",
+    "shortDescription": "Energetic puppy Daisy is full of life and ready to learn. She needs an active family.",
+    "fullDescription": "Daisy was part of an accidental litter and came to us when her family couldn't keep all the puppies. She's a bundle of energy with a curious nose that's always sniffing out adventures. Daisy is still learning her manners and would benefit from obedience training and an active lifestyle. She loves playing fetch, going on hikes, and meeting new people and dogs. Daisy would thrive with an experienced dog owner who can provide structure, exercise, and lots of love.",
+    "personality": ["Energetic", "Curious", "Friendly", "Trainable"],
+    "medicalInfo": "Spayed, vaccinated, microchipped. Healthy and full of energy.",
+    "adoptionFee": 275,
+    "sponsorshipMonthly": 45,
+    "images": [
+      "assets/images/animals/daisy-1.jpg",
+      "assets/images/animals/daisy-2.jpg",
+      "assets/images/animals/daisy-3.jpg"
+    ],
+    "mainImage": "assets/images/animals/daisy-1.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Shadow",
+    "species": "Cat",
+    "breed": "Black Domestic Shorthair",
+    "age": "6 months",
+    "gender": "Male",
+    "size": "Small",
+    "rescueDate": "2024-10-20",
+    "status": "Available",
+    "shortDescription": "Adorable kitten Shadow is playful, social, and ready to bring joy to his forever home.",
+    "fullDescription": "Shadow was born in our shelter after his pregnant mother was rescued. He's been socialized from birth and is incredibly friendly and confident. Shadow loves playing with other cats and would do wonderfully in a home with another young cat for companionship. He's mastered the litter box, scratching post, and has impeccable kitten manners. Shadow's playful antics will keep you entertained for hours, and his purrs will melt your heart. He's ready to grow up in a loving home.",
+    "personality": ["Playful", "Social", "Confident", "Loving"],
+    "medicalInfo": "Neutered, vaccinated, microchipped. Healthy kitten.",
+    "adoptionFee": 125,
+    "sponsorshipMonthly": 30,
+    "images": [
+      "assets/images/animals/shadow-1.jpg",
+      "assets/images/animals/shadow-2.jpg",
+      "assets/images/animals/shadow-3.jpg"
+    ],
+    "mainImage": "assets/images/animals/shadow-1.jpg"
+  }
+]

@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    
+    <!-- SEO Meta Tags -->
+    <title>Save Lives Today - Animal Rescue Charity | Donate & Make a Difference</title>
+    <meta name="description" content="Help us rescue, rehabilitate, and rehome animals in need. Your donation saves lives. Support our mission with a one-time or monthly contribution.">
+    <meta name="keywords" content="animal rescue, donate to animals, animal charity, pet adoption, animal welfare, rescue animals">
+    <meta name="author" content="Animal Rescue Charity">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://animalrescue.org/">
+    <meta property="og:title" content="Save Lives Today - Animal Rescue Charity">
+    <meta property="og:description" content="Help us rescue, rehabilitate, and rehome animals in need. Your donation saves lives.">
+    <meta property="og:image" content="https://animalrescue.org/assets/images/og-image.jpg">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://animalrescue.org/">
+    <meta property="twitter:title" content="Save Lives Today - Animal Rescue Charity">
+    <meta property="twitter:description" content="Help us rescue, rehabilitate, and rehome animals in need. Your donation saves lives.">
+    <meta property="twitter:image" content="https://animalrescue.org/assets/images/og-image.jpg">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+    
+    <!-- Structured Data for Non-Profit -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "NGO",
+      "name": "Animal Rescue Charity",
+      "url": "https://animalrescue.org",
+      "logo": "https://animalrescue.org/assets/images/logo.png",
+      "description": "Dedicated to rescuing, rehabilitating, and rehoming animals in need",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "123 Rescue Street",
+        "addressLocality": "City",
+        "addressRegion": "State",
+        "postalCode": "12345",
+        "addressCountry": "US"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+1-555-RESCUE",
+        "contactType": "Customer Service",
+        "email": "info@animalrescue.org"
+      },
+      "sameAs": [
+        "https://facebook.com/animalrescue",
+        "https://twitter.com/animalrescue",
+        "https://instagram.com/animalrescue"
+      ]
+    }
+    </script>
+    
+    <!-- Donation Action Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "DonateAction",
+      "recipient": {
+        "@type": "NGO",
+        "name": "Animal Rescue Charity"
+      }
+    }
+    </script>
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/components.css">
+    
+    <!-- Google Analytics Placeholder -->
+    <!-- Replace G-XXXXXXXXXX with your GA4 Measurement ID -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-XXXXXXXXXX');
+    </script>
+    
+    <!-- Conversion Pixel Placeholder -->
+    <!-- Add your Facebook Pixel, Google Ads, or other tracking pixels here -->
+</head>
+<body>
+    <!-- Language Toggle -->
+    <div class="language-toggle" id="languageToggle">
+        <button class="lang-btn active" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="ar">عربي</button>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <a href="#" class="logo">
+                    <img src="assets/images/logo.png" alt="Animal Rescue Charity Logo" width="50" height="50">
+                    <span data-i18n="nav.title">Animal Rescue</span>
+                </a>
+                <ul class="nav-links">
+                    <li><a href="#about" data-i18n="nav.about">About</a></li>
+                    <li><a href="#animals" data-i18n="nav.animals">Animals</a></li>
+                    <li><a href="#impact" data-i18n="nav.impact">Impact</a></li>
+                    <li><a href="#volunteer" data-i18n="nav.volunteer">Volunteer</a></li>
+                    <li><a href="#faq" data-i18n="nav.faq">FAQ</a></li>
+                </ul>
+                <button class="btn btn-primary" onclick="scrollToDonation()" data-i18n="nav.donate">Donate Now</button>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-background">
+            <video class="hero-video" autoplay muted loop playsinline poster="assets/images/hero-poster.jpg">
+                <source src="assets/videos/hero-video.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title" data-i18n="hero.title">Every Life Deserves a Second Chance</h1>
+                <p class="hero-subtitle" data-i18n="hero.subtitle">Join us in rescuing, healing, and rehoming animals in need. Your compassion can transform lives today.</p>
+                <div class="hero-cta">
+                    <button class="btn btn-primary btn-lg" onclick="scrollToDonation()" data-i18n="hero.cta">Donate Now</button>
+                    <button class="btn btn-secondary btn-lg" onclick="scrollToSection('impact')" data-i18n="hero.learn">See Our Impact</button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="2847">0</span>
+                        <span class="stat-label" data-i18n="hero.stats.rescued">Animals Rescued</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="1923">0</span>
+                        <span class="stat-label" data-i18n="hero.stats.adopted">Successfully Adopted</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="5600">0</span>
+                        <span class="stat-label" data-i18n="hero.stats.donors">Active Donors</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Donation Widget Section -->
+    <section class="donation-section" id="donation">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 data-i18n="donation.title">Make Your Donation</h2>
+                <p data-i18n="donation.subtitle">Every contribution helps us save more lives. Choose your impact below.</p>
+            </div>
+            
+            <div class="donation-widget">
+                <div class="donation-type-toggle">
+                    <button class="toggle-btn active" data-type="one-time" data-i18n="donation.oneTime">One-Time</button>
+                    <button class="toggle-btn" data-type="monthly" data-i18n="donation.monthly">Monthly</button>
+                </div>
+                
+                <div class="donation-amounts">
+                    <button class="amount-btn" data-amount="25">$25</button>
+                    <button class="amount-btn" data-amount="50">$50</button>
+                    <button class="amount-btn active" data-amount="100">$100</button>
+                    <button class="amount-btn" data-amount="250">$250</button>
+                    <button class="amount-btn" data-amount="500">$500</button>
+                    <button class="amount-btn custom-amount-btn" data-amount="custom" data-i18n="donation.custom">Custom</button>
+                </div>
+                
+                <div class="custom-amount-input" id="customAmountInput" style="display: none;">
+                    <input type="number" id="customAmount" placeholder="Enter amount" min="1" step="1">
+                </div>
+                
+                <div class="donation-impact" id="donationImpact">
+                    <p data-i18n="donation.impact.100">Your $100 donation can provide medical care for 2 rescued animals</p>
+                </div>
+                
+                <div class="payment-methods">
+                    <h3 data-i18n="donation.paymentMethod">Choose Payment Method</h3>
+                    <div class="payment-options">
+                        <button class="payment-btn active" data-method="card">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="1" y="4" width="22" height="16" rx="2" ry="2"></rect>
+                                <line x1="1" y1="10" x2="23" y2="10"></line>
+                            </svg>
+                            <span data-i18n="donation.card">Credit Card</span>
+                        </button>
+                        <button class="payment-btn" data-method="paypal">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M20.067 8.478c.492.88.556 2.014.3 3.327-.74 3.806-3.276 5.12-6.514 5.12h-.5a.805.805 0 00-.794.68l-.04.22-.63 3.993-.028.15a.805.805 0 01-.794.68H7.72a.483.483 0 01-.477-.558L7.418 21h1.518l.95-6.02h1.385c4.678 0 7.75-2.203 8.796-6.502z"/>
+                                <path d="M2.379 0h7.99c1.384 0 2.485.296 3.089 1.03.581.706.76 1.747.536 3.101-.675 4.08-3.82 6.207-8.32 6.207H3.59L2.38 0z"/>
+                            </svg>
+                            <span>PayPal</span>
+                        </button>
+                        <button class="payment-btn" data-method="mobile">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect>
+                                <line x1="12" y1="18" x2="12.01" y2="18"></line>
+                            </svg>
+                            <span data-i18n="donation.mobile">Mobile Money</span>
+                        </button>
+                    </div>
+                </div>
+                
+                <form class="donation-form" id="donationForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="donorName" data-i18n="donation.form.name">Full Name *</label>
+                            <input type="text" id="donorName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="donorEmail" data-i18n="donation.form.email">Email Address *</label>
+                            <input type="email" id="donorEmail" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="donorPhone" data-i18n="donation.form.phone">Phone Number (Optional)</label>
+                        <input type="tel" id="donorPhone">
+                    </div>
+                    
+                    <!-- Card Payment Fields -->
+                    <div id="cardPaymentFields" class="payment-fields">
+                        <div class="form-group">
+                            <label data-i18n="donation.form.cardNumber">Card Number *</label>
+                            <div id="card-element" class="card-element">
+                                <!-- Stripe Card Element will be inserted here -->
+                                <input type="text" placeholder="4242 4242 4242 4242" disabled>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label data-i18n="donation.form.expiry">Expiry Date *</label>
+                                <input type="text" placeholder="MM/YY" disabled>
+                            </div>
+                            <div class="form-group">
+                                <label data-i18n="donation.form.cvc">CVC *</label>
+                                <input type="text" placeholder="123" disabled>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- PayPal Fields -->
+                    <div id="paypalPaymentFields" class="payment-fields" style="display: none;">
+                        <div id="paypal-button-container">
+                            <!-- PayPal Button will be rendered here -->
+                            <p class="integration-note" data-i18n="donation.form.paypalNote">PayPal button will appear here after integration</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Mobile Money Fields -->
+                    <div id="mobilePaymentFields" class="payment-fields" style="display: none;">
+                        <div class="form-group">
+                            <label for="mobileNumber" data-i18n="donation.form.mobileNumber">Mobile Number *</label>
+                            <input type="tel" id="mobileNumber" placeholder="+1 234 567 8900">
+                        </div>
+                        <div class="form-group">
+                            <label for="mobileProvider" data-i18n="donation.form.provider">Provider *</label>
+                            <select id="mobileProvider">
+                                <option value="">Select Provider</option>
+                                <option value="mpesa">M-Pesa</option>
+                                <option value="mtn">MTN Mobile Money</option>
+                                <option value="airtel">Airtel Money</option>
+                                <option value="orange">Orange Money</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="coverFees">
+                            <span data-i18n="donation.form.coverFees">Cover transaction fees so 100% goes to animals</span>
+                        </label>
+                    </div>
+                    
+                    <div class="form-group checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="emailUpdates">
+                            <span data-i18n="donation.form.updates">Send me updates about the animals I'm helping</span>
+                        </label>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary btn-lg btn-block" id="submitDonation">
+                        <span data-i18n="donation.form.submit">Complete Donation</span>
+                    </button>
+                    
+                    <div class="security-badges">
+                        <span class="badge">🔒 SSL Secured</span>
+                        <span class="badge">✓ PCI Compliant</span>
+                        <span class="badge">✓ 256-bit Encryption</span>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Campaign Progress Section -->
+    <section class="campaign-progress" id="campaign">
+        <div class="container">
+            <div class="progress-card">
+                <h3 data-i18n="campaign.title">Winter Emergency Fund</h3>
+                <p data-i18n="campaign.description">Help us provide shelter, warmth, and medical care during the harsh winter months</p>
+                
+                <div class="progress-stats">
+                    <div class="stat">
+                        <span class="stat-value" id="currentAmount">$0</span>
+                        <span class="stat-label" data-i18n="campaign.raised">Raised</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-value" id="goalAmount">$0</span>
+                        <span class="stat-label" data-i18n="campaign.goal">Goal</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-value" id="donorCount">0</span>
+                        <span class="stat-label" data-i18n="campaign.donors">Donors</span>
+                    </div>
+                </div>
+                
+                <div class="progress-bar-container">
+                    <div class="progress-bar" id="progressBar">
+                        <div class="progress-fill" id="progressFill"></div>
+                    </div>
+                    <span class="progress-percentage" id="progressPercentage">0%</span>
+                </div>
+                
+                <div class="recent-donors" id="recentDonors">
+                    <h4 data-i18n="campaign.recentDonors">Recent Donors</h4>
+                    <div class="donor-list" id="donorList">
+                        <!-- Populated by JavaScript -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Stories Section -->
+    <section class="impact-stories" id="impact">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 data-i18n="impact.title">Stories of Hope & Transformation</h2>
+                <p data-i18n="impact.subtitle">See how your donations create real change in the lives of animals</p>
+            </div>
+            
+            <div class="stories-grid" id="storiesGrid">
+                <!-- Populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Animal Profiles Section -->
+    <section class="animal-profiles" id="animals">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 data-i18n="animals.title">Meet Our Rescued Animals</h2>
+                <p data-i18n="animals.subtitle">Each one has a unique story and is waiting for a loving home</p>
+            </div>
+            
+            <div class="animals-grid" id="animalsGrid">
+                <!-- Populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Wishlist Section -->
+    <section class="wishlist-section" id="wishlist">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 data-i18n="wishlist.title">Donate Essential Supplies</h2>
+                <p data-i18n="wishlist.subtitle">Help us stock our shelter with items our animals need most</p>
+            </div>
+            
+            <div class="wishlist-grid" id="wishlistGrid">
+                <!-- Populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Volunteer Section -->
+    <section class="volunteer-section" id="volunteer">
+        <div class="container">
+            <div class="volunteer-content">
+                <div class="volunteer-info">
+                    <h2 data-i18n="volunteer.title">Join Our Volunteer Team</h2>
+                    <p data-i18n="volunteer.description">Make a hands-on difference in the lives of rescued animals. Whether you can spare a few hours a week or want to commit to regular shifts, we have opportunities for everyone.</p>
+                    
+                    <div class="volunteer-benefits">
+                        <h3 data-i18n="volunteer.benefits.title">Why Volunteer With Us?</h3>
+                        <ul>
+                            <li data-i18n="volunteer.benefits.1">Work directly with rescued animals</li>
+                            <li data-i18n="volunteer.benefits.2">Flexible scheduling to fit your lifestyle</li>
+                            <li data-i18n="volunteer.benefits.3">Training and support provided</li>
+                            <li data-i18n="volunteer.benefits.4">Join a passionate community</li>
+                            <li data-i18n="volunteer.benefits.5">Make a tangible impact every day</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="volunteer-form-container">
+                    <form class="volunteer-form" id="volunteerForm">
+                        <h3 data-i18n="volunteer.form.title">Sign Up to Volunteer</h3>
+                        
+                        <div class="form-group">
+                            <label for="volName" data-i18n="volunteer.form.name">Full Name *</label>
+                            <input type="text" id="volName" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="volEmail" data-i18n="volunteer.form.email">Email Address *</label>
+                            <input type="email" id="volEmail" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="volPhone" data-i18n="volunteer.form.phone">Phone Number *</label>
+                            <input type="tel" id="volPhone" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="volRole" data-i18n="volunteer.form.role">Preferred Role *</label>
+                            <select id="volRole" required>
+                                <option value="">Select a role</option>
+                                <option value="animal-care" data-i18n="volunteer.roles.animalCare">Animal Care</option>
+                                <option value="dog-walking" data-i18n="volunteer.roles.dogWalking">Dog Walking</option>
+                                <option value="cat-socialization" data-i18n="volunteer.roles.catSocial">Cat Socialization</option>
+                                <option value="admin" data-i18n="volunteer.roles.admin">Administrative Support</option>
+                                <option value="events" data-i18n="volunteer.roles.events">Event Coordination</option>
+                                <option value="transport" data-i18n="volunteer.roles.transport">Animal Transport</option>
+                                <option value="foster" data-i18n="volunteer.roles.foster">Foster Care</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="volAvailability" data-i18n="volunteer.form.availability">Availability *</label>
+                            <select id="volAvailability" required>
+                                <option value="">Select availability</option>
+                                <option value="weekday-morning" data-i18n="volunteer.availability.weekdayMorning">Weekday Mornings</option>
+                                <option value="weekday-afternoon" data-i18n="volunteer.availability.weekdayAfternoon">Weekday Afternoons</option>
+                                <option value="weekday-evening" data-i18n="volunteer.availability.weekdayEvening">Weekday Evenings</option>
+                                <option value="weekend" data-i18n="volunteer.availability.weekend">Weekends</option>
+                                <option value="flexible" data-i18n="volunteer.availability.flexible">Flexible</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="volStartDate" data-i18n="volunteer.form.startDate">Preferred Start Date *</label>
+                            <input type="date" id="volStartDate" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="volExperience" data-i18n="volunteer.form.experience">Previous Experience with Animals</label>
+                            <textarea id="volExperience" rows="3" placeholder="Tell us about your experience..."></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="volId" data-i18n="volunteer.form.id">ID Document (Optional)</label>
+                            <input type="file" id="volId" accept=".pdf,.jpg,.jpeg,.png">
+                            <small data-i18n="volunteer.form.idNote">For background check purposes</small>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-lg btn-block">
+                            <span data-i18n="volunteer.form.submit">Submit Application</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof Section -->
+    <section class="social-proof" id="social-proof">
+        <div class="container">
+            <!-- Partner Logos -->
+            <div class="partners-section">
+                <h3 data-i18n="social.partners.title">Trusted By</h3>
+                <div class="partners-grid">
+                    <div class="partner-logo">
+                        <img src="assets/images/partners/partner-1.png" alt="Partner 1" loading="lazy">
+                    </div>
+                    <div class="partner-logo">
+                        <img src="assets/images/partners/partner-2.png" alt="Partner 2" loading="lazy">
+                    </div>
+                    <div class="partner-logo">
+                        <img src="assets/images/partners/partner-3.png" alt="Partner 3" loading="lazy">
+                    </div>
+                    <div class="partner-logo">
+                        <img src="assets/images/partners/partner-4.png" alt="Partner 4" loading="lazy">
+                    </div>
+                    <div class="partner-logo">
+                        <img src="assets/images/partners/partner-5.png" alt="Partner 5" loading="lazy">
+                    </div>
+                    <div class="partner-logo">
+                        <img src="assets/images/partners/partner-6.png" alt="Partner 6" loading="lazy">
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Testimonials -->
+            <div class="testimonials-section">
+                <h3 data-i18n="social.testimonials.title">What Our Supporters Say</h3>
+                <div class="testimonials-carousel" id="testimonialsCarousel">
+                    <!-- Populated by JavaScript -->
+                </div>
+                <div class="carousel-controls">
+                    <button class="carousel-btn prev" id="prevTestimonial" aria-label="Previous testimonial">‹</button>
+                    <button class="carousel-btn next" id="nextTestimonial" aria-label="Next testimonial">›</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section" id="faq">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 data-i18n="faq.title">Frequently Asked Questions</h2>
+                <p data-i18n="faq.subtitle">Everything you need to know about donating and supporting our mission</p>
+            </div>
+            
+            <div class="faq-accordion" id="faqAccordion">
+                <!-- Populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust & Security Section -->
+    <section class="trust-section">
+        <div class="container">
+            <div class="trust-grid">
+                <div class="trust-item">
+                    <div class="trust-icon">🔒</div>
+                    <h4 data-i18n="trust.secure.title">Secure Donations</h4>
+                    <p data-i18n="trust.secure.description">256-bit SSL encryption protects your information</p>
+                </div>
+                <div class="trust-item">
+                    <div class="trust-icon">✓</div>
+                    <h4 data-i18n="trust.compliant.title">PCI Compliant</h4>
+                    <p data-i18n="trust.compliant.description">Meeting the highest security standards</p>
+                </div>
+                <div class="trust-item">
+                    <div class="trust-icon">📊</div>
+                    <h4 data-i18n="trust.transparent.title">100% Transparent</h4>
+                    <p data-i18n="trust.transparent.description">See exactly how your donation is used</p>
+                </div>
+                <div class="trust-item">
+                    <div class="trust-icon">🏆</div>
+                    <h4 data-i18n="trust.certified.title">Certified Non-Profit</h4>
+                    <p data-i18n="trust.certified.description">501(c)(3) tax-deductible donations</p>
+                </div>
+            </div>
+            
+            <div class="trust-links">
+                <a href="#" data-i18n="trust.links.privacy">Privacy Policy</a>
+                <a href="#" data-i18n="trust.links.terms">Terms of Service</a>
+                <a href="#" data-i18n="trust.links.financials">Financial Reports</a>
+                <a href="#" data-i18n="trust.links.annual">Annual Report</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4 data-i18n="footer.about.title">About Us</h4>
+                    <p data-i18n="footer.about.description">We are dedicated to rescuing, rehabilitating, and rehoming animals in need. Every life matters, and together we can make a difference.</p>
+                    <div class="social-links">
+                        <a href="https://facebook.com/animalrescue" aria-label="Facebook" target="_blank">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                            </svg>
+                        </a>
+                        <a href="https://twitter.com/animalrescue" aria-label="Twitter" target="_blank">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/>
+                            </svg>
+                        </a>
+                        <a href="https://instagram.com/animalrescue" aria-label="Instagram" target="_blank">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.319 1.347 20.651.935 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227-.224.562-.479.96-.899 1.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678c-3.405 0-6.162 2.76-6.162 6.162 0 3.405 2.76 6.162 6.162 6.162 3.405 0 6.162-2.76 6.162-6.162 0-3.405-2.76-6.162-6.162-6.162zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405c0 .795-.646 1.44-1.44 1.44-.795 0-1.44-.646-1.44-1.44 0-.794.646-1.439 1.44-1.439.793-.001 1.44.645 1.44 1.439z"/>
+                            </svg>
+                        </a>
+                        <a href="https://youtube.com/animalrescue" aria-label="YouTube" target="_blank">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 data-i18n="footer.quickLinks.title">Quick Links</h4>
+                    <ul>
+                        <li><a href="#about" data-i18n="footer.quickLinks.about">About Us</a></li>
+                        <li><a href="#animals" data-i18n="footer.quickLinks.animals">Our Animals</a></li>
+                        <li><a href="#impact" data-i18n="footer.quickLinks.impact">Our Impact</a></li>
+                        <li><a href="#volunteer" data-i18n="footer.quickLinks.volunteer">Volunteer</a></li>
+                        <li><a href="#faq" data-i18n="footer.quickLinks.faq">FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 data-i18n="footer.contact.title">Contact Us</h4>
+                    <ul class="contact-info">
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                            <span>123 Rescue Street, City, State 12345</span>
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                            </svg>
+                            <span>+1-555-RESCUE (733-2831)</span>
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                            <span>info@animalrescue.org</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 data-i18n="footer.newsletter.title">Stay Updated</h4>
+                    <p data-i18n="footer.newsletter.description">Get rescue stories and updates delivered to your inbox</p>
+                    <form class="newsletter-form" id="newsletterForm">
+                        <input type="email" placeholder="Your email address" required data-i18n-placeholder="footer.newsletter.placeholder">
+                        <button type="submit" class="btn btn-primary" data-i18n="footer.newsletter.submit">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Animal Rescue Charity. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#" data-i18n="footer.legal.privacy">Privacy Policy</a>
+                    <a href="#" data-i18n="footer.legal.terms">Terms of Service</a>
+                    <a href="#" data-i18n="footer.legal.cookies">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Animal Detail Modal -->
+    <div class="modal" id="animalModal" role="dialog" aria-labelledby="modalTitle" aria-hidden="true">
+        <div class="modal-overlay" onclick="closeModal()"></div>
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()" aria-label="Close modal">&times;</button>
+            <div id="modalBody">
+                <!-- Populated by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/donation.js"></script>
+    <script src="js/i18n.js"></script>
+    <script src="js/analytics.js"></script>
+    
+    <!-- Stripe.js - Replace with your publishable key -->
+    <!-- <script src="https://js.stripe.com/v3/"></script> -->
+    
+    <!-- PayPal SDK - Replace with your client ID -->
+    <!-- <script src="https://www.paypal.com/sdk/js?client-id=YOUR_CLIENT_ID&currency=USD"></script> -->
+</body>
+</html>

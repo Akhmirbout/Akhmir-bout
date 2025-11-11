@@ -1,0 +1,123 @@
+{
+  "currentCampaign": {
+    "id": 1,
+    "title": "Winter Emergency Fund",
+    "description": "Help us provide shelter, warmth, and medical care during the harsh winter months",
+    "goalAmount": 50000,
+    "currentAmount": 37250,
+    "donorCount": 428,
+    "startDate": "2024-11-01",
+    "endDate": "2025-01-31",
+    "recentDonors": [
+      { "name": "Jennifer M.", "location": "Boston", "amount": 100, "date": "2024-11-10" },
+      { "name": "David K.", "location": "Chicago", "amount": 50, "date": "2024-11-10" },
+      { "name": "Lisa P.", "location": "Denver", "amount": 250, "date": "2024-11-09" },
+      { "name": "Robert T.", "location": "Austin", "amount": 75, "date": "2024-11-09" },
+      { "name": "Amanda S.", "location": "Miami", "amount": 150, "date": "2024-11-09" },
+      { "name": "James W.", "location": "Seattle", "amount": 200, "date": "2024-11-08" },
+      { "name": "Maria G.", "location": "Phoenix", "amount": 50, "date": "2024-11-08" },
+      { "name": "Thomas H.", "location": "Atlanta", "amount": 100, "date": "2024-11-08" }
+    ]
+  },
+  "impactStories": [
+    {
+      "id": 1,
+      "title": "Rocky's Remarkable Recovery",
+      "animal": "Rocky",
+      "species": "Dog",
+      "shortStory": "Found with severe injuries and malnutrition, Rocky received emergency surgery and months of rehabilitation. Today, he's thriving in his forever home, running and playing like a puppy again.",
+      "beforeImage": "assets/images/stories/rocky-before.jpg",
+      "afterImage": "assets/images/stories/rocky-after.jpg",
+      "donationImpact": "Your donations covered Rocky's $3,500 surgery and recovery care",
+      "date": "2024-09-15"
+    },
+    {
+      "id": 2,
+      "title": "Whiskers' Second Chance",
+      "animal": "Whiskers",
+      "species": "Cat",
+      "shortStory": "Rescued from a hoarding situation with 40 other cats, Whiskers was terrified and sick. With patience, medical care, and love, she transformed into a confident, healthy cat who now brings joy to her adoptive family.",
+      "beforeImage": "assets/images/stories/whiskers-before.jpg",
+      "afterImage": "assets/images/stories/whiskers-after.jpg",
+      "donationImpact": "Your support provided medical treatment and socialization for Whiskers",
+      "date": "2024-08-20"
+    },
+    {
+      "id": 3,
+      "title": "The Miracle Litter",
+      "animal": "Puppies",
+      "species": "Dog",
+      "shortStory": "A pregnant dog was rescued just days before giving birth. All five puppies were born healthy at our shelter and received round-the-clock care. Today, all five puppies and their mother have found loving homes.",
+      "beforeImage": "assets/images/stories/puppies-before.jpg",
+      "afterImage": "assets/images/stories/puppies-after.jpg",
+      "donationImpact": "Your generosity ensured safe delivery and care for this family",
+      "date": "2024-10-01"
+    }
+  ],
+  "wishlist": [
+    {
+      "id": 1,
+      "item": "Premium Dog Food",
+      "description": "One month supply for 10 dogs",
+      "price": 150,
+      "icon": "🍖",
+      "priority": "high"
+    },
+    {
+      "id": 2,
+      "item": "Cat Litter & Supplies",
+      "description": "Monthly supplies for shelter cats",
+      "price": 75,
+      "icon": "🐱",
+      "priority": "high"
+    },
+    {
+      "id": 3,
+      "item": "Vaccination Package",
+      "description": "Vaccines for one animal",
+      "price": 85,
+      "icon": "💉",
+      "priority": "high"
+    },
+    {
+      "id": 4,
+      "item": "Spay/Neuter Surgery",
+      "description": "Surgery for one animal",
+      "price": 200,
+      "icon": "🏥",
+      "priority": "medium"
+    },
+    {
+      "id": 5,
+      "item": "Blankets & Bedding",
+      "description": "Comfort items for kennels",
+      "price": 50,
+      "icon": "🛏️",
+      "priority": "medium"
+    },
+    {
+      "id": 6,
+      "item": "Toys & Enrichment",
+      "description": "Mental stimulation supplies",
+      "price": 40,
+      "icon": "🎾",
+      "priority": "low"
+    },
+    {
+      "id": 7,
+      "item": "Leashes & Collars",
+      "description": "Walking equipment set",
+      "price": 35,
+      "icon": "🦮",
+      "priority": "medium"
+    },
+    {
+      "id": 8,
+      "item": "Emergency Medical Fund",
+      "description": "Critical care for injured animals",
+      "price": 500,
+      "icon": "🚑",
+      "priority": "high"
+    }
+  ]
+}

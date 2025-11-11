@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "name": "Sarah Johnson",
+    "role": "Monthly Donor",
+    "location": "Seattle, WA",
+    "photo": "assets/images/testimonials/sarah.jpg",
+    "text": "I've been supporting Animal Rescue for three years now, and seeing the impact of my monthly donations brings me so much joy. The transparency and dedication of this organization is unmatched. Every update I receive shows exactly how my contribution is making a difference.",
+    "rating": 5
+  },
+  {
+    "id": 2,
+    "name": "Michael Chen",
+    "role": "Adopter & Volunteer",
+    "location": "Portland, OR",
+    "photo": "assets/images/testimonials/michael.jpg",
+    "text": "We adopted our dog Max from this shelter two years ago, and he's been the best addition to our family. The staff was incredibly helpful throughout the adoption process, and their follow-up care has been exceptional. Now I volunteer every weekend to give back!",
+    "rating": 5
+  },
+  {
+    "id": 3,
+    "name": "Emily Rodriguez",
+    "role": "Corporate Sponsor",
+    "location": "San Francisco, CA",
+    "photo": "assets/images/testimonials/emily.jpg",
+    "text": "Our company has partnered with Animal Rescue for our corporate giving program, and it's been an incredible experience. The team makes it easy to get involved, and our employees love the volunteer opportunities. We've seen firsthand the amazing work they do.",
+    "rating": 5
+  }
+]

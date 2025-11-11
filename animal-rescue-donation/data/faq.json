@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "question": "Is my donation tax-deductible?",
+    "answer": "Yes! We are a registered 501(c)(3) non-profit organization. All donations are tax-deductible to the fullest extent allowed by law. You will receive a receipt via email immediately after your donation, which you can use for tax purposes. Our Tax ID number is included on all receipts."
+  },
+  {
+    "id": 2,
+    "question": "How is my donation used?",
+    "answer": "Your donation directly supports animal rescue, rehabilitation, and rehoming efforts. Approximately 85% of donations go directly to animal care (food, medical treatment, shelter), 10% to operational costs (facility maintenance, utilities), and 5% to administrative expenses. We publish detailed financial reports annually on our website for complete transparency."
+  },
+  {
+    "id": 3,
+    "question": "Can I donate to a specific animal?",
+    "answer": "Absolutely! You can sponsor a specific animal through our sponsorship program. Your monthly contribution helps cover that animal's food, medical care, and shelter costs. You'll receive regular updates and photos of your sponsored animal. You can also make one-time donations designated for a specific animal's medical care or adoption preparation."
+  },
+  {
+    "id": 4,
+    "question": "Is my payment information secure?",
+    "answer": "Yes, your security is our top priority. We use industry-standard 256-bit SSL encryption for all transactions. We are PCI DSS compliant and partner with trusted payment processors (Stripe, PayPal) that handle your payment information securely. We never store your complete credit card information on our servers."
+  },
+  {
+    "id": 5,
+    "question": "Can I set up a recurring monthly donation?",
+    "answer": "Yes! Monthly donations are incredibly valuable as they provide consistent, predictable support for our animals. You can easily set up a recurring donation by selecting the 'Monthly' option on our donation form. You can modify or cancel your recurring donation at any time by contacting us or through your donor account."
+  },
+  {
+    "id": 6,
+    "question": "Do you accept donations other than money?",
+    "answer": "Yes! We gratefully accept in-kind donations of supplies from our wishlist, including pet food, toys, blankets, and cleaning supplies. We also accept donations of professional services (veterinary care, photography, web design). Please contact us before dropping off physical donations to ensure we can accommodate them."
+  },
+  {
+    "id": 7,
+    "question": "How can I volunteer at the shelter?",
+    "answer": "We welcome volunteers! You can sign up through our volunteer form on this page. We offer various opportunities including animal care, dog walking, cat socialization, administrative support, and event coordination. All volunteers must complete a brief orientation and background check. We provide training and flexible scheduling to fit your availability."
+  },
+  {
+    "id": 8,
+    "question": "Will I receive updates about the impact of my donation?",
+    "answer": "Yes! All donors receive our monthly newsletter featuring rescue stories, adoption updates, and impact reports. Monthly donors receive additional personalized updates. You can also follow us on social media for daily updates and behind-the-scenes content. We believe in transparency and love sharing the difference your support makes."
+  }
+]
